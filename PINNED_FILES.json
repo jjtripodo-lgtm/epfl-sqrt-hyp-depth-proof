@@ -1,0 +1,16 @@
+{
+ "LICENSE": "e9da63de2018d6a9eb8c783ef96d22903f75ff2a3abba517895b9ae3b87dff21",
+ "certificates/hyp_certificate.json.gz": "3c0e6e1c636bbbaea4633b2103f7ba1c4370a6f5d2e72755ae9b6730da6fd153",
+ "certificates/sqrt_certificate.json.gz": "17e0cc4c2d0a02c087dabe99f966c39172dc47abe7dc61c6928a449ad656915c",
+ "check_circuit.py": "c7685c7bf59d503b7374adf0fe4e0fc2b0cc9f7b3979e7d297db57bfc9448e3a",
+ "check_official.py": "cf2ef6ed11fa7f1934ad2edbbfbbdd768d923ed3b943d418b1a7726a738fdae0",
+ "circuits/hyp_depth_2027.blif.xz": "03dd23418beae7bd8e5af6f3627237b6617d8430764e3835dbf7a4a7c7fb2897",
+ "circuits/sqrt_depth_2027.blif.xz": "cef8a46727391a3b776b9c24fdd2bb71d37123f9153db2b665f146874a2bf603",
+ "licenses/epfl_benchmarks_mit.txt": "83e4dd21429a91fb7cea67a476032a9641425e5355df2e0f589a738b6ec9fd2c",
+ "official/hyp.blif.xz": "39d2b11fea491c483b211e597d147f4466683e924fd378b0ea40398427af9a3d",
+ "official/sqrt.blif.xz": "42b3c1c84d6064b6f61c9a1bd99798106f6eedfecfd0c64d5321d9e9410292dd",
+ "test_attacks.py": "d479f4ab0e81994b013aee53fef4b62f178843aa888638d1e4bab008a42084aa",
+ "test_checker.py": "c2b6fb1d2decc321571f6730bf4c50f2d813679adb9fae0ef1b6c383ab13ae43",
+ "verify.py": "fc504cafb58877154f2342cea25158fb709400ff466859c4713fa7ecec58729f",
+ "verify.sh": "645e005fb12b3354b46ca7e613c4b409a75904352b845986155a5ea458342f28"
+}
